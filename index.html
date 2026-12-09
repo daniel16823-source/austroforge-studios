@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<title>AustroForge Studios | Schnitzel Panic</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #101010;
+    color: #ffffff;
+    text-align: center;
+}
+
+header {
+    padding: 45px 20px;
+    background: #080808;
+    border-bottom: 3px solid #ff7900;
+}
+
+.studio {
+    font-size: clamp(30px, 6vw, 55px);
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.orange {
+    color: #ff7900;
+}
+
+.subtitle {
+    color: #aaaaaa;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.language {
+    margin-top: 25px;
+}
+
+button {
+    background: #222222;
+    color: white;
+    border: 1px solid #ff7900;
+    padding: 10px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 4px;
+}
+
+button:hover, button.active {
+    background: #ff7900;
+    color: #111111;
+}
+
+.hero {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.hero img {
+    width: 100%;
+    border-radius: 18px;
+    box-shadow: 0 0 35px #ff790033;
+}
+
+h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #ff7900;
+}
+
+.description {
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.8;
+    color: #dddddd;
+    font-size: 18px;
+}
+
+.status {
+    display: inline-block;
+    background: #ff7900;
+    color: #111111;
+    padding: 16px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.feature {
+    background: #1b1b1b;
+    border: 1px solid #333333;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.feature span {
+    font-size: 40px;
+}
+
+.feature p {
+    color: #bbbbbb;
+    line-height: 1.6;
+}
+
+.about {
+    background: #171717;
+    padding: 45px 20px;
+    margin-top: 30px;
+}
+
+footer {
+    background: #080808;
+    border-top: 2px solid #ff7900;
+    padding: 30px 20px;
+    color: #999999;
+    font-size: 14px;
+}
+
+a {
+    color: #ff7900;
+}
+
+[hidden] {
+    display: none !important;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="studio">
+        AUSTRO<span class="orange">FORGE</span>
+    </div>
+    <div class="subtitle">STUDIOS</div>
+
+    <div class="language">
+        <button id="deButton" class="active"
+            onclick="setLanguage('de')">Deutsch</button>
+        <button id="enButton"
+            onclick="setLanguage('en')">English</button>
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+
+    <img src="logo.png" alt="Schnitzel Panic">
+
+    <h1>SCHNITZEL <span class="orange">PANIC</span></h1>
+
+    <h2>Keep calm and flip the Schnitzel!</h2>
+
+    <div data-lang="de">
+        <p class="description">
+            Ein Schnitzel. Eine Pfanne. Pures Chaos!
+            Wirf dein Schnitzel in die Luft, meistere
+            Hindernisse, sammle Münzen und kämpfe
+            dich an die Spitze der Online-Rangliste.
+            Bist du bereit für die knusprigste
+            Herausforderung deines Lebens?
+        </p>
+
+        <div class="status">
+            Bald auf Google Play
+        </div>
+    </div>
+
+    <div data-lang="en" hidden>
+        <p class="description">
+            One Schnitzel. One Pan. Pure Chaos!
+            Flip your schnitzel, overcome obstacles,
+            collect coins and climb the online
+            leaderboard. Are you ready for the
+            crispiest challenge of your life?
+        </p>
+
+        <div class="status">
+            Coming soon to Google Play
+        </div>
+    </div>
+
+</section>
+
+<section class="features" data-lang="de">
+
+    <div class="feature">
+        <span>🍳</span>
+        <h2>Arcade-Action</h2>
+        <p>Meistere Hindernisse und verbessere deinen Highscore.</p>
+    </div>
+
+    <div class="feature">
+        <span>🌍</span>
+        <h2>Spielwelten</h2>
+        <p>Entdecke abwechslungsreiche Welten.</p>
+    </div>
+
+    <div class="feature">
+        <span>🪙</span>
+        <h2>Skins & Shop</h2>
+        <p>Sammle Münzen und individualisiere dein Spiel.</p>
+    </div>
+
+    <div class="feature">
+        <span>🏆</span>
+        <h2>Online-Rangliste</h2>
+        <p>Miss dich mit anderen Spielern.</p>
+    </div>
+
+</section>
+
+<section class="features" data-lang="en" hidden>
+
+    <div class="feature">
+        <span>🍳</span>
+        <h2>Arcade Action</h2>
+        <p>Master obstacles and beat your high score.</p>
+    </div>
+
+    <div class="feature">
+        <span>🌍</span>
+        <h2>Game Worlds</h2>
+        <p>Explore a variety of unique worlds.</p>
+    </div>
+
+    <div class="feature">
+        <span>🪙</span>
+        <h2>Skins & Shop</h2>
+        <p>Collect coins and customize your game.</p>
+    </div>
+
+    <div class="feature">
+        <span>🏆</span>
+        <h2>Online Leaderboard</h2>
+        <p>Compete with other players.</p>
+    </div>
+
+</section>
+
+<section class="about">
+
+    <div data-lang="de">
+        <h2>Über AustroForge Studios</h2>
+        <p class="description">
+            Ein unabhängiges Entwicklerstudio aus Österreich.
+            Unser Ziel: unterhaltsame, kreative und
+            zugängliche Spiele für alle.
+        </p>
+    </div>
+
+    <div data-lang="en" hidden>
+        <h2>About AustroForge Studios</h2>
+        <p class="description">
+            An independent game studio from Austria.
+            Our mission is to create entertaining,
+            creative and accessible games for everyone.
+        </p>
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 AustroForge Studios</p>
+    <p>Made in Austria 🇦🇹</p>
+
+    <p data-lang="de">
+        Datenschutz und Kontakt folgen vor Veröffentlichung.
+    </p>
+
+    <p data-lang="en" hidden>
+        Privacy policy and contact details coming before release.
+    </p>
+</footer>
+
+<script>
+function setLanguage(language) {
+    document.documentElement.lang = language;
+
+    document.querySelectorAll('[data-lang]').forEach(element => {
+        element.hidden = element.dataset.lang !== language;
+    });
+
+    document.getElementById('deButton')
+        .classList.toggle('active', language === 'de');
+
+    document.getElementById('enButton')
+        .classList.toggle('active', language === 'en');
+}
+</script>
+
+</body>
+</html>
