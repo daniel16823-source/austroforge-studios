@@ -137,13 +137,38 @@ h2 {
 footer {
     background: #080808;
     border-top: 2px solid #ff7900;
-    padding: 30px 20px;
+    padding: 35px 20px;
     color: #999999;
     font-size: 14px;
 }
 
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    display: inline-block;
+    background: #1b1b1b;
+    border: 1px solid #ff7900;
+    border-radius: 8px;
+    padding: 12px 20px;
+    color: #ff7900;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-links a:hover {
+    background: #ff7900;
+    color: #111111;
+}
+
 a {
     color: #ff7900;
+    overflow-wrap: anywhere;
 }
 
 [hidden] {
@@ -158,11 +183,13 @@ a {
     <div class="studio">
         AUSTRO<span class="orange">FORGE</span>
     </div>
+
     <div class="subtitle">STUDIOS</div>
 
     <div class="language">
         <button id="deButton" class="active"
             onclick="setLanguage('de')">Deutsch</button>
+
         <button id="enButton"
             onclick="setLanguage('en')">English</button>
     </div>
@@ -225,7 +252,7 @@ a {
 
     <div class="feature">
         <span>🪙</span>
-        <h2>Skins & Shop</h2>
+        <h2>Skins &amp; Shop</h2>
         <p>Sammle Münzen und individualisiere dein Spiel.</p>
     </div>
 
@@ -253,7 +280,7 @@ a {
 
     <div class="feature">
         <span>🪙</span>
-        <h2>Skins & Shop</h2>
+        <h2>Skins &amp; Shop</h2>
         <p>Collect coins and customize your game.</p>
     </div>
 
@@ -269,6 +296,7 @@ a {
 
     <div data-lang="de">
         <h2>Über AustroForge Studios</h2>
+
         <p class="description">
             Ein unabhängiges Entwicklerstudio aus Österreich.
             Unser Ziel: unterhaltsame, kreative und
@@ -278,6 +306,7 @@ a {
 
     <div data-lang="en" hidden>
         <h2>About AustroForge Studios</h2>
+
         <p class="description">
             An independent game studio from Austria.
             Our mission is to create entertaining,
@@ -290,16 +319,62 @@ a {
 </main>
 
 <footer>
+
+    <div data-lang="de">
+
+        <h2>Kontakt &amp; Datenschutz</h2>
+
+        <p>
+            Fragen, Feedback oder technische Probleme?
+            Kontaktiere uns gerne!
+        </p>
+
+        <div class="footer-links">
+
+            <a href="./privacy.html">
+                Datenschutzerklärung
+            </a>
+
+            <a href="mailto:daniel16823@gmail.com">
+                Kontakt &amp; Support
+            </a>
+
+        </div>
+
+    </div>
+
+    <div data-lang="en" hidden>
+
+        <h2>Contact &amp; Privacy</h2>
+
+        <p>
+            Questions, feedback or technical issues?
+            Feel free to contact us!
+        </p>
+
+        <div class="footer-links">
+
+            <a href="./privacy.html">
+                Privacy Policy
+            </a>
+
+            <a href="mailto:daniel16823@gmail.com">
+                Contact &amp; Support
+            </a>
+
+        </div>
+
+    </div>
+
+    <p>
+        <a href="mailto:daniel16823@gmail.com">
+            daniel16823@gmail.com
+        </a>
+    </p>
+
     <p>© 2026 AustroForge Studios</p>
     <p>Made in Austria 🇦🇹</p>
 
-    <p data-lang="de">
-        Datenschutz und Kontakt folgen vor Veröffentlichung.
-    </p>
-
-    <p data-lang="en" hidden>
-        Privacy policy and contact details coming before release.
-    </p>
 </footer>
 
 <script>
