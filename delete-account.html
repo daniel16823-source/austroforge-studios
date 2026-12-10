@@ -1,1 +1,511 @@
 
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontolöschung | AustroForge Studios</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #101010;
+    color: #dddddd;
+    line-height: 1.8;
+}
+
+header {
+    background: #080808;
+    border-bottom: 3px solid #ff7900;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.studio {
+    color: white;
+    font-size: clamp(26px, 6vw, 45px);
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.orange {
+    color: #ff7900;
+}
+
+.subtitle {
+    letter-spacing: 4px;
+    color: #aaaaaa;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px 22px;
+}
+
+h1, h2 {
+    color: #ff7900;
+    line-height: 1.4;
+}
+
+h2 {
+    margin-top: 35px;
+    border-bottom: 1px solid #333333;
+    padding-bottom: 10px;
+}
+
+a {
+    color: #ff7900;
+    overflow-wrap: anywhere;
+}
+
+button {
+    background: #222222;
+    color: white;
+    border: 1px solid #ff7900;
+    padding: 10px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+    font-weight: bold;
+}
+
+button.active, button:hover {
+    background: #ff7900;
+    color: #111111;
+}
+
+.action {
+    display: inline-block;
+    background: #ff7900;
+    color: #111111;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 10px 0;
+}
+
+.notice {
+    background: #1b1b1b;
+    border-left: 4px solid #ff7900;
+    padding: 15px 20px;
+    margin: 20px 0;
+}
+
+footer {
+    background: #080808;
+    border-top: 2px solid #ff7900;
+    padding: 30px 20px;
+    text-align: center;
+    color: #999999;
+}
+
+[hidden] {
+    display: none !important;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="studio">
+        AUSTRO<span class="orange">FORGE</span>
+    </div>
+
+    <div class="subtitle">STUDIOS</div>
+    <p>Schnitzel Panic</p>
+
+    <button id="deButton" class="active"
+        onclick="setLanguage('de')">Deutsch</button>
+
+    <button id="enButton"
+        onclick="setLanguage('en')">English</button>
+</header>
+
+<main>
+
+<article data-lang="de">
+
+<h1>Konto- und Datenlöschung</h1>
+
+<p>Stand: 10. Dezember 2026</p>
+
+<p>
+Diese Seite informiert darüber, wie Nutzer von
+Schnitzel Panic die Löschung ihres Spielerkontos
+oder einzelner personenbezogener Daten beantragen
+können.
+</p>
+
+<h2>1. Spielerkonto vollständig löschen</h2>
+
+<p>
+Schnitzel Panic verwendet automatisch erstellte,
+anonyme Spielerkonten. Eine Registrierung mit
+E-Mail-Adresse oder Passwort ist nicht erforderlich.
+</p>
+
+<p>So beantragst du die Löschung:</p>
+
+<ol>
+    <li>Öffne dein Spielerprofil in Schnitzel Panic.</li>
+    <li>Notiere deinen Spielernamen.</li>
+    <li>Sende uns über den folgenden Link eine Löschanfrage.</li>
+    <li>Wir informieren dich über die erforderliche
+        Überprüfung deiner Berechtigung.</li>
+    <li>Nach erfolgreicher Überprüfung bearbeiten
+        wir deine Löschanfrage.</li>
+</ol>
+
+<a class="action"
+href="mailto:daniel16823@gmail.com?subject=Schnitzel%20Panic%20-%20Kontoloeschung">
+Kontolöschung beantragen
+</a>
+
+<div class="notice">
+Bitte übermittle keine Passwörter, Sitzungstoken
+oder sonstigen vertraulichen Zugangsdaten.
+Ein Spielername allein ist kein ausreichender
+Nachweis der Kontoinhaberschaft.
+</div>
+
+<h2>2. Welche Daten werden gelöscht?</h2>
+
+<p>
+Bei einer vollständigen Kontolöschung umfasst
+die Löschung grundsätzlich folgende Daten:
+</p>
+
+<ul>
+    <li>Spielerkonto und zugehörige Spieler-ID</li>
+    <li>Spielername</li>
+    <li>Länderangabe</li>
+    <li>Online-Highscore</li>
+    <li>Combo-Rekorde</li>
+    <li>Münzrekorde</li>
+    <li>Kontobezogene Zeitstempel</li>
+    <li>Kontobezogene Sicherheits- und
+        Anfragebegrenzungsdaten</li>
+</ul>
+
+<p>
+Der zugehörige Eintrag in der Online-Rangliste
+wird entfernt.
+</p>
+
+<h2>3. Einzelne Daten ohne Kontolöschung löschen</h2>
+
+<p>
+Du kannst auch die Löschung einzelner
+personenbezogener Daten beantragen, ohne
+dein gesamtes Spielerkonto löschen zu müssen.
+</p>
+
+<p>Dazu gehören beispielsweise:</p>
+
+<ul>
+    <li>Deine freiwillige Länderangabe</li>
+    <li>Deine gespeicherten Online-Spielrekorde</li>
+</ul>
+
+<p>
+Gib in deiner Anfrage an, welche Daten
+entfernt werden sollen. Daten, die für den
+Fortbestand des Spielerkontos technisch
+erforderlich sind, können gegebenenfalls
+nur zusammen mit dem Konto gelöscht werden.
+</p>
+
+<a class="action"
+href="mailto:daniel16823@gmail.com?subject=Schnitzel%20Panic%20-%20Datenloeschung">
+Datenlöschung beantragen
+</a>
+
+<h2>4. Bearbeitungsdauer und Aufbewahrung</h2>
+
+<p>
+Löschanfragen werden ohne unangemessene
+Verzögerung bearbeitet. Eine Rückmeldung
+erfolgt grundsätzlich innerhalb eines Monats
+nach Eingang der Anfrage gemäß Art. 12 DSGVO.
+Gesetzlich zulässige Verlängerungen bleiben
+vorbehalten.
+</p>
+
+<p>
+Bestimmte Informationen können vorübergehend
+in technischen Protokollen oder Sicherungskopien
+verbleiben. Die Aufbewahrungsdauer richtet
+sich nach den tatsächlich eingesetzten
+Dienstleister- und Sicherungseinstellungen.
+</p>
+
+<p>
+Soweit gesetzliche Aufbewahrungspflichten
+bestehen oder Informationen zur Geltendmachung,
+Ausübung oder Verteidigung von Rechtsansprüchen
+erforderlich sind, können diese entsprechend
+länger aufbewahrt werden.
+</p>
+
+<h2>5. Lokal gespeicherte Spielinformationen</h2>
+
+<p>
+Spielstände, Münzen, freigeschaltete Inhalte,
+Erfolge und Einstellungen können lokal auf
+deinem Endgerät gespeichert sein.
+</p>
+
+<p>
+Eine serverseitige Kontolöschung entfernt
+diese lokalen Daten nicht automatisch.
+Du kannst sie über die Geräteeinstellungen
+durch Löschen der App-Daten entfernen.
+</p>
+
+<div class="notice">
+Eine vollständige Kontolöschung kann zum
+dauerhaften Verlust deiner Online-Rekorde führen.
+Lösche deine lokalen App-Daten möglichst erst,
+nachdem deine Kontoinhaberschaft überprüft wurde.
+</div>
+
+<h2>6. Externe Dienstleister</h2>
+
+<p>
+Für Daten, die von externen Dienstleistern
+in eigener datenschutzrechtlicher Verantwortung
+verarbeitet werden, können zusätzliche
+Löschmöglichkeiten beim jeweiligen Anbieter
+bestehen.
+</p>
+
+<p>
+Weitere Informationen findest du in unserer
+<a href="./privacy.html">Datenschutzerklärung</a>.
+</p>
+
+<h2>7. Kontakt</h2>
+
+<p>
+<strong>AustroForge Studios</strong><br>
+Daniel Heissenberger<br>
+Österreich<br>
+E-Mail:
+<a href="mailto:daniel16823@gmail.com">
+daniel16823@gmail.com
+</a>
+</p>
+
+</article>
+
+<article data-lang="en" hidden>
+
+<h1>Account and Data Deletion</h1>
+
+<p>Last updated: December 10, 2026</p>
+
+<p>
+This page explains how Schnitzel Panic users
+can request deletion of their player account
+or individual personal data.
+</p>
+
+<h2>1. Delete your player account</h2>
+
+<p>
+Schnitzel Panic uses automatically created
+anonymous player accounts. Registration
+with an email address or password is not required.
+</p>
+
+<p>To request account deletion:</p>
+
+<ol>
+    <li>Open your player profile in Schnitzel Panic.</li>
+    <li>Make a note of your username.</li>
+    <li>Submit a deletion request using the link below.</li>
+    <li>We will inform you about the required
+        account ownership verification.</li>
+    <li>Once verification is successful, we will
+        process your deletion request.</li>
+</ol>
+
+<a class="action"
+href="mailto:daniel16823@gmail.com?subject=Schnitzel%20Panic%20-%20Account%20Deletion">
+Request account deletion
+</a>
+
+<div class="notice">
+Do not send passwords, session tokens or
+other confidential credentials.
+A username alone is not sufficient proof
+of account ownership.
+</div>
+
+<h2>2. What data will be deleted?</h2>
+
+<p>
+Complete account deletion generally includes
+the following information:
+</p>
+
+<ul>
+    <li>Player account and associated player ID</li>
+    <li>Username</li>
+    <li>Country information</li>
+    <li>Online high score</li>
+    <li>Combo records</li>
+    <li>Coin records</li>
+    <li>Account-related timestamps</li>
+    <li>Account-related security and
+        rate-limiting data</li>
+</ul>
+
+<p>
+The associated online leaderboard entry
+will be removed.
+</p>
+
+<h2>3. Delete individual data without deleting your account</h2>
+
+<p>
+You may also request deletion of individual
+personal data without deleting your entire
+player account.
+</p>
+
+<p>This may include:</p>
+
+<ul>
+    <li>Your optional country information</li>
+    <li>Your stored online game records</li>
+</ul>
+
+<p>
+Specify which information you would like
+to have removed. Information technically
+required to maintain your player account
+may need to be deleted together with
+the account itself.
+</p>
+
+<a class="action"
+href="mailto:daniel16823@gmail.com?subject=Schnitzel%20Panic%20-%20Data%20Deletion">
+Request data deletion
+</a>
+
+<h2>4. Processing time and data retention</h2>
+
+<p>
+Deletion requests are processed without
+undue delay. A response is generally provided
+within one month of receiving the request,
+in accordance with Article 12 GDPR.
+Legally permitted extensions may apply.
+</p>
+
+<p>
+Certain information may temporarily remain
+in technical logs or backups. Retention
+periods depend on the actual service provider
+and backup settings.
+</p>
+
+<p>
+Information may be retained for longer where
+required by law or where necessary for the
+establishment, exercise or defence of
+legal claims.
+</p>
+
+<h2>5. Locally stored game information</h2>
+
+<p>
+Game progress, coins, unlocked content,
+achievements and settings may be stored
+locally on your device.
+</p>
+
+<p>
+Server-side account deletion does not
+automatically remove this local information.
+You can remove it by clearing the app data
+through your device settings.
+</p>
+
+<div class="notice">
+Complete account deletion may result in
+the permanent loss of your online records.
+Where possible, do not clear your local app
+data until account ownership has been verified.
+</div>
+
+<h2>6. External service providers</h2>
+
+<p>
+For information processed by external
+service providers acting as independent
+data controllers, additional deletion
+options may be available directly from
+the relevant provider.
+</p>
+
+<p>
+For more information, please refer to our
+<a href="./privacy.html">Privacy Policy</a>.
+</p>
+
+<h2>7. Contact</h2>
+
+<p>
+<strong>AustroForge Studios</strong><br>
+Daniel Heissenberger<br>
+Austria<br>
+Email:
+<a href="mailto:daniel16823@gmail.com">
+daniel16823@gmail.com
+</a>
+</p>
+
+</article>
+
+</main>
+
+<footer>
+    <p>
+        <a href="./index.html">Home</a>
+        |
+        <a href="./privacy.html">Datenschutz / Privacy</a>
+    </p>
+
+    <p>© 2026 AustroForge Studios</p>
+    <p>Made in Austria 🇦🇹</p>
+</footer>
+
+<script>
+function setLanguage(language) {
+    document.documentElement.lang = language;
+
+    document.querySelectorAll('[data-lang]').forEach(element => {
+        element.hidden = element.dataset.lang !== language;
+    });
+
+    document.getElementById('deButton')
+        .classList.toggle('active', language === 'de');
+
+    document.getElementById('enButton')
+        .classList.toggle('active', language === 'en');
+}
+</script>
+
+</body>
+</html>
+
